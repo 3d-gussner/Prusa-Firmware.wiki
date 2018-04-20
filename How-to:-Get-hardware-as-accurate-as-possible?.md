@@ -32,13 +32,30 @@ Now we can start with the bed leveling
   * Measure from the top x-rod to the bed, while the depth measure part touches both x-rods, on the left, center, and right
   * Move bed with G1 Y95 and measure again like before
   * Move bed with G1 Y180 and measure again
-  * Example of measurements:
+
+### Example of measurements:
 
 |        |        | Left   | Center | Right  |        |
 |--------|--------|--------|--------|--------|--------|
 |        |        |        |        |        |        |
-|  Back  |        | 131.15 | 131.57 | 131.82 |        |
+|  Rear  |        | 131.15 | 131.57 | 131.82 |        |
 | Middle |        | 131.13 | 131.33 | 131.37 |        |
 | Front  |        | 131.27 | 131.33 | 131.05 |        |
 
 We can use these values to find potential spots to investigate by [visualize](http://lokspace.eu/3d-printer-auto-bed-leveling-mesh-visualizer/) it
+![Measured Bed](https://github.com/3d-gussner/Prusa-Firmware/blob/MK3-private_build/Images/Hyperfine_Bed_Leveling/Measured-bed.png)
+
+Here you can see that the back right corner is quiet high compared to the center. By subtracting the center value from the others you can see how much it differs:
+
+|        |        | Left   | Center | Right  |        |
+|--------|--------|--------|--------|--------|--------|
+|        |  -0.18 |        |   0.24 |        |   0.49 |
+|  Rear  |        | 131.15 | 131.57 | 131.82 |        |
+| Middle |  -0.20 | 131.13 | 131.33 | 131.37 |   0.04 |
+| Front  |        | 131.27 | 131.33 | 131.05 |        |
+|        |  -0.06 |        |   0.00 |        |  -0.28 |
+
+As we should be able to use precision shim washers or shim the spacers to +-0.10 try to fix the spacers/washers/screws at least with an value above/below +-0.20.
+In this case
+* With a MK42 heated bed (Prusa i3 MK2/s) Rear/Right and Front/Right (as it has 6 spacers, 4 in the corners and 2 in the center
+* With a MK52 heated bed (Prusa i3 MK2.5 and MK3) Middle/Left, Rear/Center, Rear/Right and Front/Right (as it has 9 spacers)
