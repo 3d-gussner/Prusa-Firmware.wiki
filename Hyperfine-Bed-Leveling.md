@@ -2,7 +2,7 @@
 
 * What is [Hyperfine Bed leveling](https://github.com/3d-gussner/Prusa-Firmware/wiki/What-is-Hyperfine-Bed-leveling%3F)
 1. Where to start?
-   1. Get the hardware as accurate as possible.
+   1. [Get the hardware as accurate as possible.](https://github.com/3d-gussner/Prusa-Firmware/wiki/How-to:-Get-hardware-as-accurate-as-possible%3F)
    2. Using stock firmware
    3. 
 * How-to:
