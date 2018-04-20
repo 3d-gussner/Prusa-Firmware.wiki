@@ -1,0 +1,1 @@
+### Disclaimer: This is a modified firmware based on Prusa firmware releases. We are not responsible for any damage/issue this modification may cause. It is the users choice which firmware she/he installs. PLEASE read the Notes carefully otherwise your printer might behave strange. 
