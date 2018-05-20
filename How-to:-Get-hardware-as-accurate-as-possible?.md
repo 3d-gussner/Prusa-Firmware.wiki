@@ -96,4 +96,4 @@ In this case
 * With a MK42 heated bed (Prusa i3 MK2/s) Rear/Right and Front/Right (as it has 6 spacers, 4 in the corners and 2 in the center)
 * With a MK52 heated bed (Prusa i3 MK2.5 and MK3) Middle/Left, Rear/Center, Rear/Right and Front/Right (as it has 9 spacers)
 
-Re-measure with calipers and compare your results.
+Re-measure with calipers and compare your results after every change.
