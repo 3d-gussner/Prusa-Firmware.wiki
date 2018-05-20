@@ -59,7 +59,7 @@ and visualize these via [Online bed level visualizer](http://lokspace.eu/3d-prin
 
 If you have Octoprint the [Bed Level Visualizer-Plugin](https://plugins.octoprint.org/plugins/bedlevelvisualizer/) will do it for you.
 
-#### Example:
+#### Example manual:
 * G80 V10 output
 
 `>>>G80 V10`
@@ -272,3 +272,16 @@ As the G81 results showing the values like you would on the bed BUT the online b
 This visualization represents now you bed level profile that the firmware measured and calculated:
 
 ![G81-results_flipped_view](https://github.com/3d-gussner/Prusa-Firmware/blob/MK3-private_build/Images/Hyperfine_Bed_Leveling/G81-results_flipped_view.png)
+
+#### Example OctoPrint plugin:
+Using the OctoPrint plugin Bed Visualizer makes it much easier.
+
+Under OctoPrint Settings -> PLUGINS ->Bed Visalizer set GCODE commands to
+
+`G80`
+
+`G81`
+
+activate 'Save Mesh' and 'Flip Y Axis' for using Prusa firmware.
+
+![OctoPrint_Plugin_BedVisualizer_results](https://github.com/3d-gussner/Prusa-Firmware/blob/MK3-private_build/Images/Hyperfine_Bed_Leveling/OctoPrint_Plugin_BedLevelVisualizer_results_view.png)
