@@ -20,7 +20,7 @@ Conclusion: Try to get the 100mm distance BUT check the heated bed lines up in 9
 ### Perpendicular y/z
 I use also the square tool to verify if the z-frame is perpendicular to y-axis.
 By placing it on the bed and against the x-rods the square tool should touch both x-rods. How higher you move the x-axis the more you can see if it touches both rods.
-![Square-tool](https://github.com/3d-gussner/Prusa-Firmware/blob/MK3-private_build/Images/Hyperfine_Bed_Leveling/Axis-perpendicular.jpg)
+![Square-tool](https://github.com/3d-gussner/Prusa/blob/master/Images/Hyperfine_Bed_Leveling/Axis-perpendicular.jpg)
 This is bit more difficult to adjust:
 * on a MK2/s and MK2.5 you can try to use the PSU as a stiffening/alignment device buy moving it. Or try to adjust the z-frame until both rods have contact with the square tool.
 * On a MK3 i expect better. But if it is you may want to try to adjust the y-rod holders.
@@ -79,7 +79,7 @@ Now we can start with the bed leveling
 | Front  |        | 131.27 | 131.33 | 131.05 |        |
 
 We can use these values to find potential spots to investigate by [visualize](http://lokspace.eu/3d-printer-auto-bed-leveling-mesh-visualizer/) it
-![Measured Bed](https://github.com/3d-gussner/Prusa-Firmware/blob/MK3-private_build/Images/Hyperfine_Bed_Leveling/Measured-bed.png)
+![Measured Bed](https://github.com/3d-gussner/Prusa/blob/master/Images/Hyperfine_Bed_Leveling/Measured-bed.png)
 
 Here you can see that the back right corner is quiet high compared to the center. By subtracting the center value from the others you can see how much it differs:
 
