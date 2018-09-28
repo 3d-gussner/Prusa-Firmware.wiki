@@ -241,13 +241,13 @@ G81
 
 But copying the G81 values into the online bed visualizer you get this kind of result:
 
-![G81-results_1st_view](https://github.com/3d-gussner/Prusa-Firmware/blob/MK3-private_build/Images/Hyperfine_Bed_Leveling/G81-results_1st_view.png)
+![G81-results_1st_view](https://github.com/3d-gussner/Prusa/blob/master/Images/Hyperfine_Bed_Leveling/G81-results_1st_view.png)
 
 **but **if you hover over the points you see that something is off if you compare it to the spreadsheet.
 
 Eventually you have to flip the picture, which looks like this and shows your mesh bed level results like you look at your bed from the front.
 
-![G81-results_real_view](https://github.com/3d-gussner/Prusa-Firmware/blob/MK3-private_build/Images/Hyperfine_Bed_Leveling/G81-results_real_view.png)
+![G81-results_real_view](https://github.com/3d-gussner/Prusa/blob/master/Images/Hyperfine_Bed_Leveling/G81-results_real_view.png)
 
 **but** it still doesn't look right as the positive values are facing down.
 
@@ -271,7 +271,7 @@ As the G81 results showing the values like you would on the bed BUT the online b
 
 This visualization represents now you bed level profile that the firmware measured and calculated:
 
-![G81-results_flipped_view](https://github.com/3d-gussner/Prusa-Firmware/blob/MK3-private_build/Images/Hyperfine_Bed_Leveling/G81-results_flipped_view.png)
+![G81-results_flipped_view](https://github.com/3d-gussner/Prusa/blob/master/Images/Hyperfine_Bed_Leveling/G81-results_flipped_view.png)
 
 #### Example OctoPrint plugin:
 Using the OctoPrint plugin Bed Visualizer makes it much easier.
@@ -284,4 +284,4 @@ Under OctoPrint Settings -> PLUGINS ->Bed Visalizer set GCODE commands to
 
 activate 'Save Mesh' and 'Flip Y Axis' for using Prusa firmware.
 
-![OctoPrint_Plugin_BedVisualizer_results](https://github.com/3d-gussner/Prusa-Firmware/blob/MK3-private_build/Images/Hyperfine_Bed_Leveling/OctoPrint_Plugin_BedLevelVisualizer_results_view.png)
+![OctoPrint_Plugin_BedVisualizer_results](https://github.com/3d-gussner/Prusa/blob/master/Images/Hyperfine_Bed_Leveling/OctoPrint_Plugin_BedLevelVisualizer_results_view.png)
