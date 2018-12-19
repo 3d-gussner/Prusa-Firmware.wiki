@@ -11,7 +11,7 @@ I never had issues to compile Prusa-Firmware  with Arduino IDE 1.8.5 (except som
 3. create a folder _portable_ under `<path>\arduino-1.6.9-windows\arduino-1.6.9\`
 Making it portable you can separate the Prusa Firmware IDE 1.6.9 from other Arduino projects, libraries, boards and sketches. It is exclusively for Prusa Firmware.
    1. Now you have `<path>\arduino-1.6.9-windows\arduino-1.6.9\portable`
-4. created a folder _output _under `<path>\arduino-1.6.9-windows\arduino-1.6.9\portable`.
+4. created a folder _output_ under `<path>\arduino-1.6.9-windows\arduino-1.6.9\portable`.
    1. Now you have `<path>\arduino-1.6.9-windows\arduino-1.6.9\portable\output`
 5. Prepare the Arduino toolchain
    1. Open the portable IDE
