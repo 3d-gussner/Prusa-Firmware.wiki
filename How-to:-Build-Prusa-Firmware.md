@@ -33,6 +33,7 @@ board=rambo
 boardsmanager.additional.urls=https://raw.githubusercontent.com/ultimachine/ArduinoAddons/master/package_ultimachine_index.json
 build.path=<path>\arduino-1.6.9-windows\arduino-1.6.9\portable\output
 build.verbose=true
+compiler.cache_core=false
 ...
 serial.stopbits=1
 sketchbook.path=<path>\arduino-1.6.9-windows\arduino-1.6.9\portable\sketchbook\libraries
