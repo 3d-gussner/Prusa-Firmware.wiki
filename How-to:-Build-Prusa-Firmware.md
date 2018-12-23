@@ -27,12 +27,13 @@ https:// raw.githubusercontent.com/ultimachine/ArduinoAddons/master/package_ulti
 
 `compiler.c.elf.flags={compiler.warning_flags} -Os -Wl,-u,vfprintf -lprintf_flt -lm -Wl,--gc-sections`
 
-7. add/modify in `<path>\arduino-1.6.9-windows\arduino-1.6.9\portable\preferences.txt` the lines
+7. add or find and modify in `<path>\arduino-1.6.9-windows\arduino-1.6.9\portable\preferences.txt` the lines
 ```
 board=rambo
 boardsmanager.additional.urls=https://raw.githubusercontent.com/ultimachine/ArduinoAddons/master/package_ultimachine_index.json
 build.path=<path>\arduino-1.6.9-windows\arduino-1.6.9\portable\output
 build.verbose=true
+....
 compiler.cache_core=false
 ...
 serial.stopbits=1
