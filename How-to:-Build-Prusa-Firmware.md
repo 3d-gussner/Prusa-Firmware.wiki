@@ -1,3 +1,4 @@
+# Update 06 Jan 2019: You can try to use https://github.com/3d-gussner/Prusa-Firmware/tree/MK3-win_build to build your firmware under Windows. Please also read the release notes https://github.com/3d-gussner/PF-build-env/releases
 
 Prusa still want us to compile the Prusa-Firmware with Arduino IDE 1.6.9 BUT the MMU2 has to be compiled with Arduino IDE 1.8.5.
 
