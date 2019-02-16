@@ -2,7 +2,7 @@
 - Please read the Windows section https://github.com/3d-gussner/Prusa-Firmware/tree/MK3-winbuild .
   
   You gonna need to copy following file to your source code path from that branch:
-  - build.sh https://github.com/3d-gussner/Prusa-Firmware/blob/MK3-winbuild/build.sh
+  - PF-build.sh https://github.com/3d-gussner/Prusa-Firmware/blob/MK3-winbuild/PF-build.sh
 - Please also read the release notes https://github.com/3d-gussner/PF-build-env/releases
 
 ### Build a Prusa Firmware environment for testing and manual compiling
