@@ -1,9 +1,14 @@
-# Update 06 Jan 2019: You can try to use https://github.com/3d-gussner/Prusa-Firmware/tree/MK3-winbuild to build your firmware under Windows. Please also read the release notes https://github.com/3d-gussner/PF-build-env/releases
+## New automatic build version available.
+- Please read the Windows section https://github.com/3d-gussner/Prusa-Firmware/tree/MK3-winbuild .
+  
+  You gonna need to copy following file to your source code path from that branch:
+  - build.sh https://github.com/3d-gussner/Prusa-Firmware/blob/MK3-winbuild/build.sh
+- Please also read the release notes https://github.com/3d-gussner/PF-build-env/releases
 
-
+### Build a Prusa Firmware environment for testing and manual compiling
 So please follow these instructions below for Arduino IDE 1.8.5 to have these exclusive for Prusa-Firmware and MMU2 delevlopment.
 
-## Step 1 - Development environment preparation for Prusa-Firmware
+### Step 1 - Development environment preparation for Prusa-Firmware
 1. Downloaded Arduino-IDE-1.8.5-windows.zip file from https://www.arduino.cc/download_handler.php?f=/arduino-1.8.5-windows.zip .
 2. extract the zip in your `<path>`
 3. create a folder _portable_ under `<path>\arduino-1.8.5-windows\arduino-1.8.5\`
@@ -31,9 +36,13 @@ board=rambo
 boardsmanager.additional.urls=https://raw.githubusercontent.com/ultimachine/ArduinoAddons/master/package_ultimachine_index.json
 build.path=<path>\arduino-1.8.5-windows\arduino-1.8.5\portable\output
 build.verbose=true
+```
 ....
+```
 compiler.cache_core=false
+```
 ...
+```
 serial.stopbits=1
 sketchbook.path=<path>\arduino-1.8.5-windows\arduino-1.8.5\portable\sketchbook\libraries
 software=ARDUINO
@@ -43,25 +52,25 @@ software=ARDUINO
 ```
 # Arduino main folder:
 export ARDUINO=<path>/arduino-1.8.5-windows/arduino-1.8.5
-
+```
 ...
-
+```
 # Output folder:
 export OUTDIR="<path>/arduino-1.8.5-windows/arduino-1.8.5/portable/output"
 ```
 This matches the exclusive Prusa IDE 1.8.5 paths with the language sh scripts.
 
-### Useful tools for Windows are:
+#### Useful tools for Windows are:
   *  Notepad++ https://notepad-plus-plus.org/ Great tool to edit and compare single files (Compare Plugin)
   * Winmerge http://winmerge.org/?lang=en I use it all the time to compare different versions of development folders and files
   * Git-scm https://git-scm.com/downloads 
 
-## Step 2 - Download or Clone Prusa-Firmware
+### Step 2 - Download or Clone Prusa-Firmware
 - You can either clone the prusa3d/Prusa-Firmware repository to a local directory or download the ZIP file from https://github.com/prusa3d/Prusa-Firmware
 - Specific released versions of source code in either .zip or .tar.gz packages can be found here: https://github.com/prusa3d/Prusa-Firmware/releases
 
 
-## Step 3 - Configure the Prusa-Firmware - select variant
+### Step 3 - Configure the Prusa-Firmware - select variant
 
 1. In the subdirectory `"Firmware/variants/"` select the configuration file (`.h`) corresponding to your printer model, make copy named `"Configuration_prusa.h"` (or make simple renaming) and copy it into `"Firmware/"` directory.
 2. If you gonna compile the firmware just in english set `LANG_MODE to 0` in file `"Firmware/config.h"` (this is now default).
@@ -69,7 +78,7 @@ This matches the exclusive Prusa IDE 1.8.5 paths with the language sh scripts.
    1. Change `#define FW_DEV_VERSION FW_VERSION_UNKNOWN` to at least `#define FW_DEV_VERSION FW_VERSION_RC` or if you 100% sure to `#define FW_DEV_VERSION FW_VERSION_GOLD`
    2. Change `#define FW_REPOSITORY "Unknown"` to `#define FW_REPOSITORY "Prusa3d"`
 
-## Step 4 - Compile the Pruse-Firmware
+### Step 4 - Compile the Pruse-Firmware
 1. Open exclusive Prusa-Firmware Arduino 1.8.5
 2. Load the firmware project with _File -> Open..._ Navigate to and open:<br/>
  ``Prusa-Firmware/Firmware/Firmware.ino``
@@ -78,7 +87,7 @@ This matches the exclusive Prusa IDE 1.8.5 paths with the language sh scripts.
 5. Export the compiled binary with _Sketch -> Export compiled Binary (CTRL-ALT-S)_.<br/>
 You will find the exported binary in ``Prusa-Firmware/Firmware/Firmware.ino.rambo.hex``
 
-## Step 5 - Upload Firmware
+### Step 5 - Upload Firmware
 1. If you have your printer connected to your computer and compiled your Prusa-Firmware successfully you can upload the "single language" Firmware directly from Arduino IDE 1.8.5. **Don't try this if you have multiple languages activeated**
    1. Check under _Tools -> Board:_ that you have chosen the `RAMBo` 
    2. Choose the correct `COM port` under _Tools -> Port:_
