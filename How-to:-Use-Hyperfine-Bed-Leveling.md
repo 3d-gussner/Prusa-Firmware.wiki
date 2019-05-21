@@ -1,5 +1,5 @@
 
-Best explanation can be found here by JeffJordan https://shop.prusa3d.com/forum/prusa-i3-kit-building-calibrating-first-print-main-f6/hyperfine-bed-leveling--t4330-s110.html#p41311
+Best explanation can be found here by JeffJordan https://forum.prusaprinters.org/forum/original-prusa-i3-mk2-s-assembly-and-first-prints-troubleshooting/hyperfine-bed-leveling/paged/6/#post-41311
 
 ![hyperfine bed leveling jeffjordan](https://user-images.githubusercontent.com/25530011/31574785-b5060a88-b0d6-11e7-87b9-a76ed8875e3a.jpg)
 
