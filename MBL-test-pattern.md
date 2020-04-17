@@ -3,7 +3,7 @@ With the MBL-test-pattern you should be able to see how good MBL is working.
 All 9 pieces should have the same layer adhesion as well surface finish.
 
 This test should be also show if a new firmware still does the job or got better or even worse.
-it makes sense to redo this after a firmware update.
+It makes sense to redo this after a firmware update.
 
 ## Live adjust Z
 With the First layer calibration you should have the "perfect" Live-Z.
@@ -26,15 +26,15 @@ But it may be different for the center, so please follow these instruction:
 - **Clean the bed**
 - Print the whole pattern.
 
-### Outcome
+## Evaluate the print results and improve
 If MBL is working fine all 9 test pattern prints should have the same good adhesion and surface finish.
 
-If they are not you can focus to print one by one that aren't good:
+If some pattern aren't "perfect" you can focus to print one by one to determine where MBL may have an issue:
 - Connect your printer via USB to Pronterface/Octoprint
 - Run `G80` command and after that `G81`
   - Copy/save the `G81` results for later.
 - Open the attached `MBL-test-pattern.3mf` file in PrusaSlicer and set your Printing (0.2mm Speed or Quality), Filament and Printer settings to the material and printer you are using.
-- remove all except the **one **you want to fine tune / do research on, so you just have ONE left on build plate.
+- remove all except the **one** you want to fine tune / do research on, so you just have ONE left on build plate.
 - Slice it and export the gcode.
 - **Clean the bed**
 - During printing the **one** pattern try to fine adjust the Live-Z so it looks "perfect" / equal to the center print.
@@ -51,3 +51,11 @@ If you want to report back your results, please add at least following informati
 - Live-Z value for the `center_HyperCal` print.
 - Live-Z values for other pattern prints that needed adjustment.
 - Add `G81` results.
+
+
+## Tips
+- On some printers the PINDA temp calibration can improve the print results
+  - You can start the PINDA temp calibration via LCD menu: Calibration -> Temp. calibration -> Calibrate
+  - Best practice is to run the PINDA Temp. calibration in the "coldest" print environment.
+  - If the temperate your print environment changes with the seasons it makes sense to rerun the Temp. calibration when it get's colder.
+- 
