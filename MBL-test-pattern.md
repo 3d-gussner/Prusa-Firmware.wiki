@@ -55,7 +55,8 @@ If you want to report back your results, please add at least following informati
 
 ## Tips
 - On some printers the PINDA temp calibration can improve the print results
-  - You can start the PINDA temp calibration via LCD menu: Calibration -> Temp. calibration -> Calibrate
+  - You can start the PINDA temp calibration via LCD menu: `Calibration -> Temp. calibration -> Calibrate`
   - Best practice is to run the PINDA Temp. calibration in the "coldest" print environment.
-  - If the temperate your print environment changes with the seasons it makes sense to rerun the Temp. calibration when it get's colder.
-- 
+  - If the temperate your of print environment changes with the seasons it makes sense to rerun the Temp. calibration when it get's colder.
+- Try to run the MBL-test-pattern with "cold" printer. As most users don't print 24/7 it makes sense to run the test when the printer is "cold" again as it would be for the next print.
+- If your edge pattern are really bad you can try to use `Bed level correct`.
