@@ -2,7 +2,7 @@
 With the MBL-test-pattern you should be able to see how good MBL is working.
 All 9 pieces should have the same layer adhesion as well surface finish.
 
-This test should be also show if a new firmware still does the job or got better or even worse.
+This test should also show if a new firmware still does the job or got better or even worse.
 It makes sense to redo this after a firmware update.
 
 ## Live adjust Z
