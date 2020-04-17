@@ -61,4 +61,4 @@ If you want to report back your results, please add at least following informati
 - Try to run the MBL-test-pattern with "cold" printer. As most users don't print 24/7 it makes sense to run the test when the printer is "cold" again as it would be for the next print.
 - If your edge pattern are really bad you can try to use `Bed level correct`.
 
-[MBL-test-pattern.3mf](https://github.com/3d-gussner/Prusa/blob/master/Prints/MBL-test-pattern.3mf)
+[MBL-test-pattern.3mf](https://github.com/3d-gussner/Prusa/raw/master/Prints/MBL-test-pattern.3mf)
