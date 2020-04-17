@@ -45,7 +45,7 @@ If some pattern aren't "perfect" you can focus to print one by one to determine 
     
     **Don't forget to clean the bed each time.**
 
-## Report
+## Report back
 If you want to report back your results, please add at least following information:
 - Printer: MK2.5, MK2.5s, MK3, MK3s
 - MMU: MMU1, MMU2, MMU2s
@@ -55,6 +55,7 @@ If you want to report back your results, please add at least following informati
 - Live-Z values for other pattern prints that needed adjustment.
 - Add `G81` results.
 
+[MBL-test-pattern report](https://github.com/3d-gussner/Prusa-Firmware/issues/70)
 
 ## Tips
 - On some printers the PINDA temp calibration can improve the print results
