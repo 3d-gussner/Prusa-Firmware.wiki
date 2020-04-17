@@ -5,6 +5,8 @@ All 9 pieces should have the same layer adhesion as well surface finish.
 This test should also show if a new firmware still does the job or got better or even worse.
 It makes sense to redo this after a firmware update.
 
+Printing the whole MBL-test-pattern should take around 19 min.
+
 ## Download the test file/s
 [MBL-test-pattern.3mf](https://github.com/3d-gussner/Prusa/raw/master/Prints/MBL-test-pattern.3mf)
 
