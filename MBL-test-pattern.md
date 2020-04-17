@@ -34,7 +34,7 @@ If MBL is working fine all 9 test pattern prints should have the same good adhes
 
 If some pattern aren't "perfect" you can focus to print one by one to determine where MBL may have an issue:
 - Connect your printer via USB to Pronterface/Octoprint
-- Run `G80` command and after that `G81`
+- Run [`G80`](https://reprap.org/wiki/G-code#G80:_Mesh-based_Z_probe) command and after that [`G81`](https://reprap.org/wiki/G-code#G81:_Mesh_bed_leveling_status)
   - Copy/save the `G81` results for later.
 - Open the attached `MBL-test-pattern.3mf` file in PrusaSlicer and set your Printing (0.2mm Speed or Quality), Filament and Printer settings to the material and printer you are using.
 - remove all except the **one** you want to fine tune / do research on, so you just have ONE left on build plate.
@@ -55,12 +55,17 @@ If you want to report back your results, please add at least following informati
 - Live-Z values for other pattern prints that needed adjustment.
 - Add `G81` results.
 
+Feel free to write additional information
+
 [MBL-test-pattern report](https://github.com/3d-gussner/Prusa-Firmware/issues/70)
 
 ## Tips
 - On some printers the PINDA temp calibration can improve the print results
   - You can start the PINDA temp calibration via LCD menu: `Calibration -> Temp. calibration -> Calibrate`
+  - Use [`G76`](https://reprap.org/wiki/G-code#G76:_PINDA_probe_temperature_calibration) command
   - Best practice is to run the PINDA Temp. calibration in the "coldest" print environment.
   - If the temperate your of print environment changes with the seasons it makes sense to rerun the Temp. calibration when it get's colder.
 - Try to run the MBL-test-pattern with "cold" printer. As most users don't print 24/7 it makes sense to run the test when the printer is "cold" again as it would be for the next print.
-- If your edge pattern are really bad you can try to use `Bed level correct`.
+- If your edge pattern are really bad you can try to use `Bed level correct` to manually fine tune the results.
+  - You can find it via LCD menu: `Calibration -> Bed level correct`
+  - Or use [`G80 Faaa Rbbb Lccc Bddd`](https://reprap.org/wiki/G-code#G80:_Mesh-based_Z_probe) command
