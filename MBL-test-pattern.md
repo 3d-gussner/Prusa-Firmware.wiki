@@ -5,6 +5,9 @@ All 9 pieces should have the same layer adhesion as well surface finish.
 This test should also show if a new firmware still does the job or got better or even worse.
 It makes sense to redo this after a firmware update.
 
+## Download the test file/s
+[MBL-test-pattern.3mf](https://github.com/3d-gussner/Prusa/raw/master/Prints/MBL-test-pattern.3mf)
+
 ## Live adjust Z
 With the First layer calibration you should have the "perfect" Live-Z.
 But it may be different for the center, so please follow these instruction:
@@ -60,5 +63,3 @@ If you want to report back your results, please add at least following informati
   - If the temperate your of print environment changes with the seasons it makes sense to rerun the Temp. calibration when it get's colder.
 - Try to run the MBL-test-pattern with "cold" printer. As most users don't print 24/7 it makes sense to run the test when the printer is "cold" again as it would be for the next print.
 - If your edge pattern are really bad you can try to use `Bed level correct`.
-
-[MBL-test-pattern.3mf](https://github.com/3d-gussner/Prusa/raw/master/Prints/MBL-test-pattern.3mf)
